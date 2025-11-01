@@ -1,0 +1,206 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "The Snake Plant, also known as Mother-in-Law’s Tongue, is one of the most resilient and low-maintenance indoor plants you can own. Its upright, sword-like leaves feature stunning green and yellow patterns that add structure and elegance to any room. Known for its ability to purify the air by removing toxins such as formaldehyde and benzene, this plant thrives in both bright and low-light environments. It requires minimal watering, making it perfect for beginners or those with busy lifestyles. With its architectural beauty and health benefits, the Snake Plant is an essential addition to every home or office.",
+    "image": "https://i.ibb.co.com/CpzFNGs6/parker-sturdivant-Lh6t-Vz-Dd-Mg-unsplash.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Monstera Deliciosa",
+    "category": "Indoor",
+    "price": 35,
+    "rating": 4.7,
+    "availableStock": 8,
+    "careLevel": "Moderate",
+    "description": "Monstera Deliciosa, also called the Swiss Cheese Plant, is a tropical beauty that brings a lush jungle vibe into your living space. Its large, glossy leaves with natural splits and holes create a striking and artistic silhouette. Native to Central America, this plant loves bright, indirect light and occasional misting to mimic its rainforest habitat. Monstera is also an excellent air purifier, filtering out indoor pollutants while enhancing the aesthetic appeal of your space. With proper care, it can grow impressively tall, becoming the centerpiece of your interior decor.",
+    "image": "https://i.ibb.co.com/0VmjV5B2/olena-bohovyk-Tp-ALGJo-HFP8-unsplash.jpg",
+    "providerName": "Leaf & Root"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 22,
+    "rating": 4.6,
+    "availableStock": 12,
+    "careLevel": "Easy",
+    "description": "The Peace Lily is a symbol of purity and tranquility, celebrated for its elegant white blooms and glossy green leaves. Perfect for shaded interiors, this plant thrives in moderate light and helps remove common indoor toxins like ammonia and formaldehyde. Its flowers can bloom multiple times throughout the year when cared for properly. The Peace Lily also signals when it’s thirsty — its leaves gently droop, reminding you it’s time to water. With its natural beauty and simplicity, it’s ideal for homes, offices, and spaces that need a touch of calm and freshness.",
+    "image": "https://i.ibb.co.com/BK68wwHs/nana-nakazwe-rr3s-Fz7ir-Uc-unsplash.jpg",
+    "providerName": "EcoBloom"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Aloe Vera",
+    "category": "Succulent",
+    "price": 20,
+    "rating": 4.9,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "Aloe Vera is not just a decorative plant but a natural healer loved worldwide. Its thick, fleshy leaves store a soothing gel that’s used to treat burns, cuts, and dry skin. This succulent thrives in bright sunlight and prefers dry soil, requiring watering only when the top layer has completely dried out. Its minimalist appearance and medicinal value make it a great fit for sunny windowsills or modern spaces. Aloe Vera is an eco-friendly companion for health-conscious plant lovers who appreciate both beauty and function.",
+    "image": "https://i.ibb.co.com/9HrrpKky/hm-zubayer-ZT3-MVe-UBn8g-unsplash.jpg",
+    "providerName": "Green Haven"
+  },
+  {
+    "plantId": 5,
+    "plantName": "ZZ Plant",
+    "category": "Low Maintenance",
+    "price": 30,
+    "rating": 4.8,
+    "availableStock": 9,
+    "careLevel": "Very Easy",
+    "description": "The ZZ Plant is a modern favorite among plant enthusiasts for its tolerance to neglect and low-light conditions. Its waxy, dark green leaves have a natural shine that makes any corner look alive and elegant. Perfect for offices and low-light apartments, this plant can thrive with infrequent watering and minimal attention. Its air-purifying ability further enhances indoor quality by filtering toxins like xylene and toluene. Durable, stylish, and nearly indestructible — the ZZ Plant is your best companion for effortless greenery.",
+    "image": "https://i.ibb.co.com/9khTtpF9/kadarius-seegars-E2al-Kui-CUKY-unsplash-1.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Indoor Tree",
+    "price": 48,
+    "rating": 4.4,
+    "availableStock": 6,
+    "careLevel": "Moderate",
+    "description": "The Fiddle Leaf Fig is the ultimate statement plant for modern interiors. With its large, violin-shaped leaves and upright growth, it instantly transforms any room into a designer space. Native to the tropical forests of West Africa, it thrives in bright, indirect light and enjoys consistent moisture without being overwatered. While it requires a bit of attention, the reward is a stunning, sculptural plant that elevates your living area. It’s especially popular among interior decorators and plant stylists for its luxurious, Instagram-worthy appearance.",
+    "image": "https://i.ibb.co.com/wNX7KZwr/kadarius-seegars-e5-W8y-Ur-SCnc-unsplash.jpg",
+    "providerName": "Leaf & Root"
+  },
+  {
+    "plantId": 7,
+    "plantName": "Spider Plant",
+    "category": "Air Purifier",
+    "price": 19,
+    "rating": 4.7,
+    "availableStock": 14,
+    "careLevel": "Easy",
+    "description": "The Spider Plant is a classic household favorite known for its arching green and white striped leaves and air-purifying properties. It’s a fast-growing plant that produces adorable baby offshoots, often called ‘spiderettes,’ which can be propagated easily. It thrives in bright, indirect light but can tolerate low-light areas as well. Ideal for hanging baskets or shelf decor, this plant enhances indoor air quality and brings cheerful, cascading greenery into your space. It’s nearly foolproof, making it perfect for first-time plant owners.",
+    "image": "https://i.ibb.co.com/cXxQjbx2/susan-wilkinson-Mfpygdu4-A0-E-unsplash.jpg",
+    "providerName": "EcoBloom"
+  },
+  {
+    "plantId": 8,
+    "plantName": "Rubber Plant",
+    "category": "Indoor",
+    "price": 32,
+    "rating": 4.5,
+    "availableStock": 11,
+    "careLevel": "Moderate",
+    "description": "The Rubber Plant, or Ficus Elastica, is a bold and beautiful indoor plant admired for its deep green, glossy leaves. A natural air purifier, it thrives in bright, filtered light and needs minimal watering once the soil dries out slightly. Its elegant foliage adds sophistication to modern interiors, whether used as a centerpiece or corner accent. Over time, it can grow into a small indoor tree, making it a long-term companion for plant enthusiasts who love structure and drama in their decor.",
+    "image": "https://i.ibb.co.com/pj0YxX6q/denley-photography-GNd-Lc38z-Nj-U-unsplash.jpg",
+    "providerName": "Green Haven"
+  },
+  {
+    "plantId": 9,
+    "plantName": "Pothos Golden",
+    "category": "Trailing Plant",
+    "price": 16,
+    "rating": 4.9,
+    "availableStock": 18,
+    "careLevel": "Easy",
+    "description": "Pothos Golden is one of the easiest and fastest-growing houseplants, making it a staple in every indoor garden. Its heart-shaped leaves shimmer with green and golden hues, cascading beautifully from shelves or hanging baskets. Highly adaptable, it grows well in both bright and low-light environments. Besides being visually stunning, Pothos Golden improves air quality by removing toxins. Whether trained to climb or trail, this plant brings a touch of effortless greenery and charm to any room.",
+    "image": "https://i.ibb.co.com/mdhFZPY/kacper-g-7a0-AWvej-XAg-unsplash.jpg",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 10,
+    "plantName": "Calathea Orbifolia",
+    "category": "Decorative",
+    "price": 38,
+    "rating": 4.6,
+    "availableStock": 7,
+    "careLevel": "Challenging",
+    "description": "Calathea Orbifolia is an exquisite houseplant admired for its wide, round leaves marked with elegant silver-green stripes. Native to South America, this plant thrives in humidity and indirect sunlight. It’s sensitive to water quality, so filtered water is best to maintain its pristine leaves. Though it requires extra attention, its stunning appearance makes every bit of care worthwhile. Perfect for plant lovers who enjoy a rewarding challenge, the Calathea Orbifolia adds texture and tropical flair to any interior setting.",
+    "image": "https://i.ibb.co.com/4gw0NMHN/Calathea-Orbifolia.jpg",
+    "providerName": "Leaf & Root"
+  },
+  {
+    "plantId": 11,
+    "plantName": "Jade Plant",
+    "category": "Succulent",
+    "price": 25,
+    "rating": 4.5,
+    "availableStock": 13,
+    "careLevel": "Easy",
+    "description": "The Jade Plant, often called the ‘Money Plant,’ is a timeless symbol of prosperity and good fortune. With its thick, glossy leaves and tree-like structure, it’s a favorite among succulent enthusiasts. Jade Plants thrive in bright light and can live for decades with minimal care, growing alongside their owners like a green companion. It stores water in its leaves, allowing long gaps between watering sessions. Perfect for desks, windowsills, or entryways, the Jade Plant adds charm and positive energy to any space.",
+    "image": "https://i.ibb.co.com/pBtRzQy7/ksjhdcsdhdfsuyg.webp",
+    "providerName": "EcoBloom"
+  },
+  {
+    "plantId": 12,
+    "plantName": "Boston Fern",
+    "category": "Hanging",
+    "price": 24,
+    "rating": 4.4,
+    "availableStock": 10,
+    "careLevel": "Moderate",
+    "description": "The Boston Fern is a timeless favorite with lush, arching fronds that bring softness and texture to any interior. This plant loves humidity, making it ideal for bathrooms or kitchens. It thrives in indirect light and needs consistent moisture to maintain its rich green foliage. Known for its air-purifying abilities, the Boston Fern filters pollutants and boosts indoor freshness. Its graceful, cascading form makes it perfect for hanging baskets or pedestal displays, adding a refreshing, natural feel to your home.",
+    "image": "https://i.ibb.co.com/Z1dBGPFw/jason-gardner-Rnrgib7lsjg-unsplash.jpg",
+    "providerName": "Green Haven"
+  }
+,
+  {
+    "id": 13,
+    "title": "Watering Tips",
+    "icon": "💧",
+    "image": "https://i.ibb.co.com/xKT0G8kN/watering.jpg",
+    "description": "Water your plants when the top inch of soil feels dry to the touch. Always check the moisture level before watering to avoid overwatering, which can lead to root rot and yellowing leaves. For most indoor plants, watering once every 7–10 days works well, but frequency can vary depending on temperature, humidity, and pot size. Use room-temperature water and ensure the pot has proper drainage so excess water can escape easily."
+  },
+  {
+    "id": 14,
+    "title": "Sunlight Tips",
+    "icon": "☀️",
+    "image": "https://i.ibb.co.com/21TqLbJX/sunlight.jpg",
+    "description": "Most indoor plants thrive in bright, indirect sunlight, which provides enough energy for growth without damaging the leaves. Direct sun exposure for too long can scorch delicate foliage, causing brown spots or faded colors. Try placing your plants near an east- or north-facing window for gentle morning light. If your space is dim, rotate your plants weekly and consider using a grow light to supplement natural sunlight."
+  },
+  {
+    "id": 15,
+    "title": "Fertilizing Tips",
+    "icon": "🌿",
+    "image": "https://i.ibb.co.com/BKHQzy4N/Fertilizing.jpg",
+    "description": "Fertilize your plants once a month during the growing season, typically from spring through early fall. Use a balanced, water-soluble fertilizer diluted to half the recommended strength to avoid nutrient burn. Stop fertilizing during winter when most plants rest and grow slowly. Consistent feeding encourages lush foliage and healthy roots, but remember that overfertilizing can harm your plants more than it helps."
+  },
+  {
+    "id": 16,
+    "name": "Dr. Amelia Greenfield",
+    "image": "https://i.ibb.co.com/JRrY99rS/Dr-Amelia-Greenfield.jpg",
+    "specialization": "Indoor Plant Care & Soil Nutrition",
+    "bio": "With over 15 years of experience in sustainable indoor gardening, Dr. Amelia Greenfield is a leading authority on soil biology and plant health. Her work focuses on creating organic soil mixes that mimic natural forest floors, providing plants with the perfect balance of nutrients, moisture, and aeration. She has trained hundreds of horticulturists and home gardeners on how to build resilient plant environments that thrive indoors without relying on chemical fertilizers. Amelia’s research emphasizes the relationship between soil microbes and plant immunity, helping plant owners grow stronger, pest-resistant greenery year-round."
+  },
+  {
+    "id": 17,
+    "name": "Leo Fernandes",
+    "image": "https://i.ibb.co.com/xtB3KYpB/leo-fernandes.jpg",
+    "specialization": "Tropical & Exotic Plants",
+    "bio": "Leo Fernandes is a tropical plant specialist and urban jungle designer who has spent the last decade studying exotic plant species from Southeast Asia and South America. His expertise lies in recreating tropical microclimates indoors, focusing on humidity regulation, leaf care, and propagation techniques. Leo has worked with interior designers to bring lush greenery into high-end commercial spaces while ensuring plant longevity. His passion is helping plant lovers understand the unique light, water, and air needs of rare tropical species — from Monsteras to Calatheas — and showing that even delicate exotics can flourish in urban homes with the right care."
+  },
+  {
+    "id": 18,
+    "name": "Sofia Tanaka",
+    "image": "https://i.ibb.co.com/fdxmbPV0/tanaka.jpg",
+    "specialization": "Plant Disease Management",
+    "bio": "Sofia Tanaka is a plant pathologist with a background in organic pest and disease control. Having worked at several botanical research institutes across Japan and Singapore, she has developed natural treatment strategies for preventing fungal and bacterial infections in both indoor and outdoor plants. Sofia believes in using eco-friendly and preventative methods such as neem oil treatments, beneficial insects, and proper airflow management. Her consultations have helped thousands of plant owners rescue dying plants and restore balance to their home ecosystems. She regularly conducts online workshops teaching how to identify early signs of disease and apply safe, non-toxic remedies."
+  },
+  {
+    "id": 19,
+    "name": "Marcus Bennett",
+    "image": "https://i.ibb.co.com/h1mVbT15/bennet.jpg",
+    "specialization": "Succulent & Cactus Expert",
+    "bio": "Marcus Bennett is one of the most recognized names in succulent and cactus care, combining artistry and science to cultivate resilient desert plants. His passion began in childhood, growing miniature cacti in his backyard, and has since evolved into a lifelong career in xeriscaping and drought-tolerant plant design. Marcus teaches proper soil drainage techniques, seasonal watering schedules, and propagation methods for hundreds of succulent varieties. He frequently lectures at horticulture expos about how to design sustainable, low-water gardens that remain stunning year-round. His motto: 'Less water, more wisdom.'"
+  },
+  {
+    "id": 20,
+    "name": "Priya Nair",
+    "image": "https://i.ibb.co.com/qF1GSKjs/sofia.jpg",
+    "specialization": "Urban Gardening & Hydroponics",
+    "bio": "Priya Nair is an environmental engineer turned hydroponic farming consultant, known for transforming small urban spaces into thriving green havens. With over 12 years of experience, she has guided communities in building vertical gardens, balcony farms, and compact hydroponic systems that require minimal space and water. Priya’s workshops focus on the future of sustainable food production and empowering individuals to grow their own herbs and vegetables at home. Her innovative systems are now used in schools and cafes to promote healthy, eco-conscious lifestyles. Priya believes that gardening is not just a hobby — it’s a movement toward self-sufficiency and greener cities."
+  }
+
+
+
+]

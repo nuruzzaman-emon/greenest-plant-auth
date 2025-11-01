@@ -1,4 +1,16 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #05c46b;
+  --color-secondary: #2c2c54;
+  --color-accent: #182c61;
+  --color-third: #38ada9;
+}
 
+a.active {
+  color: tomato;
+  text-decoration: underline;
+}

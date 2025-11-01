@@ -1,10 +1,66 @@
 import { createBrowserRouter } from "react-router";
 import HomeLayout from "../layout/HomeLayout";
+import Home from "../components/Home";
+import Plants from "../components/Plants/Plants";
+import Profile from "../components/Profile/Profile";
+import PlantDetails from "../components/PlantDetails/PlantDetails";
+import AuthLayout from "../layout/AuthLayout";
+import Login from "../Pages/Login/Login";
+import SignUp from "../Pages/SignUp/SignUp";
+import AllPlants from "../components/AllPlants/AllPlants";
+import ForgetPassword from "../Pages/FogetPassword/ForgetPassword";
 
-
-export const router  =  createBrowserRouter([
-    {
-        path: "/",
-        element: <HomeLayout/>
-    }
-])
+export const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <HomeLayout />,
+    children: [
+      {
+        index: true,
+        element: <Home></Home>,
+        loader: () => fetch("/plant.json"),
+      },
+      {
+        path: "/allplants",
+        element: <AllPlants></AllPlants>,
+        loader: () => fetch("/plant.json"),
+      },
+      {
+        path: "/plants",
+        element: <Plants></Plants>,
+      },
+      {
+        path: "/profile",
+        element: <Profile></Profile>,
+      },
+      {
+        path: "/plant-details/:id",
+        element: <PlantDetails></PlantDetails>,
+        loader: () => fetch("/plant.json"),
+      },
+      {
+        path: "/alldata",
+        element: <AllPlants></AllPlants>,
+        loader: () => fetch("/plant.json"),
+      },
+      {
+        path: "/resetpassword",
+        element: <ForgetPassword></ForgetPassword>,
+      },
+    ],
+  },
+  {
+    path: "/auth",
+    element: <AuthLayout></AuthLayout>,
+    children: [
+      {
+        path: "/auth/login",
+        element: <Login></Login>,
+      },
+      {
+        path: "/auth/signup",
+        element: <SignUp></SignUp>,
+      },
+    ],
+  },
+]);
