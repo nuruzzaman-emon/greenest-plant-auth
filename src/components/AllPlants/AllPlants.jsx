@@ -1,12 +1,10 @@
 import React from "react";
 import { FaStar } from "react-icons/fa";
-import { Link, useLoaderData, useParams } from "react-router";
+import { Link, useLoaderData, useLocation } from "react-router";
 
 const AllPlants = () => {
   const allPlants = useLoaderData();
   const allCardPlants = allPlants.slice(0, 12);
-  const params = useParams();
-  console.log(params, allCardPlants);
   return (
     <div className="w-11/12 mx-auto">
       <h2 className="text-5xl text-primary font-bold text-center mt-20 mb-16">

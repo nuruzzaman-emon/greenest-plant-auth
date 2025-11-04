@@ -35,7 +35,7 @@ const ForgetPassword = () => {
         <p className="text-lg text-blue-500"><Link to={"/auth/login"}>Login</Link></p>
         </fieldset>
       </form>
-      <ToastContainer />
+      <ToastContainer position="top-center" />
     </div>
   );
 };

@@ -9,6 +9,7 @@ import Login from "../Pages/Login/Login";
 import SignUp from "../Pages/SignUp/SignUp";
 import AllPlants from "../components/AllPlants/AllPlants";
 import ForgetPassword from "../Pages/FogetPassword/ForgetPassword";
+import PrivateRoutes from "../PrivateRoute/PrivateRoutes";
 
 export const router = createBrowserRouter([
   {
@@ -31,11 +32,19 @@ export const router = createBrowserRouter([
       },
       {
         path: "/profile",
-        element: <Profile></Profile>,
+        element: (
+          <PrivateRoutes>
+            <Profile></Profile>
+          </PrivateRoutes>
+        ),
       },
       {
         path: "/plant-details/:id",
-        element: <PlantDetails></PlantDetails>,
+        element: (
+          <PrivateRoutes>
+            <PlantDetails></PlantDetails>
+          </PrivateRoutes>
+        ),
         loader: () => fetch("/plant.json"),
       },
       {

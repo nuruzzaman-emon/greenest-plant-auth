@@ -2,11 +2,12 @@ import React, { use, useState } from "react";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { Link, useNavigate } from "react-router";
 import { AuthContext } from "../../Provider/AuthContext";
+import { toast, ToastContainer } from "react-toastify";
 
 const SignUp = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
-  const { signUp, profileUpdate } = use(AuthContext);
+  const { signUp, profileUpdate ,signInWithGoogle} = use(AuthContext);
   const navigate = useNavigate();
 
   const handleShowPasswordBtn = () => {
@@ -29,6 +30,7 @@ const SignUp = () => {
         "Please Provide a Strong Password With One Uppercase, One Lowercase and Al Least 6 Digits"
       );
     }
+
     signUp(email, password)
       .then((result) => {
         const user = result.user;
@@ -38,11 +40,21 @@ const SignUp = () => {
       })
       .catch((error) => {
         setError("");
-        console.log(error);
         setError(error.message);
-        console.log(error.message);
+        console.log(error);
       });
+
   };
+
+  const hanldeGoogleSignIn = () => { 
+    signInWithGoogle().then(result => { 
+      console.log(result.user)
+      toast.success("Successfully sign in with Google")
+    }).catch(error => { 
+      setError(error.message)
+      console.log(error.message)
+    })
+  }
 
   return (
     <div>
@@ -109,7 +121,7 @@ const SignUp = () => {
                 -------OR-------
               </h2>
               {/* Google */}
-              <button className="btn bg-white text-black border-[#e5e5e5]">
+              <button onClick={hanldeGoogleSignIn} className="btn bg-white text-black border-[#e5e5e5]">
                 <svg
                   aria-label="Google logo"
                   width="16"
@@ -143,6 +155,7 @@ const SignUp = () => {
           </div>
         </div>
       </div>
+      <ToastContainer position="top-center" />
     </div>
   );
 };

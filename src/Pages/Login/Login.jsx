@@ -1,14 +1,15 @@
-import React, { use, useRef, useState } from "react";
+import React, { use, useState } from "react";
 import { FaEye } from "react-icons/fa";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../../Provider/AuthContext";
 
 const Login = () => {
   const navigate = useNavigate();
+  const location = useLocation();
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
-  const { login } = use(AuthContext);
-  // console.log(login)
+  const { login, signInWithGoogle } = use(AuthContext);
+  // console.log(location)
 
   // for showPasswordBtn
   const handleShowPasswordBtn = () => {
@@ -21,12 +22,23 @@ const Login = () => {
     const email = e.target.email.value;
     const password = e.target.password.value;
     login(email, password)
-      .then((result) => {
-        const user = result.user;
-        navigate("/home")
+      .then(() => {
+        navigate(location.state || "/");
       })
       .catch((error) => {
         setError(error.message);
+      });
+  };
+
+  const handleSigninWithGoogle = () => {
+    signInWithGoogle()
+      .then((result) => {
+        console.log(result.user);
+        navigate("/");
+      })
+      .catch((error) => {
+        setError(error.message);
+        console.log(error.message);
       });
   };
 
@@ -64,7 +76,8 @@ const Login = () => {
                 </a>
               </div>
               <div>
-                <Link to={"/resetpassword"}
+                <Link
+                  to={"/resetpassword"}
                   className="link link-hover mt-5 font-bold text-blue-500"
                 >
                   Forgot password?
@@ -81,9 +94,14 @@ const Login = () => {
                 Sign Up
               </Link>
             </p>
-            <h2 className="text-xl text-gray-400 font-medium">-------OR-------</h2>
+            <h2 className="text-xl text-gray-400 font-medium">
+              -------OR-------
+            </h2>
             {/* Google */}
-            <button className="btn bg-white text-black border-[#e5e5e5]">
+            <button
+              onClick={handleSigninWithGoogle}
+              className="btn bg-white text-black border-[#e5e5e5]"
+            >
               <svg
                 aria-label="Google logo"
                 width="16"

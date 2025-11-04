@@ -12,10 +12,9 @@ const Home = () => {
   const cardPlants = allData.slice(0, 8);
   const plantTips = allData.slice(12, 15);
   const experts = allData.slice(15, 20);
-  console.log(allData, cardPlants,plantTips, experts);
+  // console.log(plantTips);
   return (
     <div className="w-11/12 mx-auto">
-      {user && <p>{user.email}</p>}
       <Hero></Hero>
       <Plants cardPlants={cardPlants}></Plants>
       <PlantTips plantTips={plantTips}></PlantTips>

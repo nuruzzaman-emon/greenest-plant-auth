@@ -22,7 +22,7 @@ const PlantDetails = () => {
         Width: "350px",
       },
     });
-    console.log("clicked");
+    // console.log("clicked");
   };
 
   return (

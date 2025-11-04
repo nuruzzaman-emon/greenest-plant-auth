@@ -9,7 +9,7 @@ const Navbar = () => {
 
   const handleLogOut = () => {
     logOut();
-    toast.info("Plsease check your email and verify the password");
+    toast.info("Log out Successfully");
     return;
   };
   // console.log(user)
@@ -53,7 +53,6 @@ const Navbar = () => {
           <div className="flex gap-1">
             <img className="w-8 h-8" src={logoImg} alt="" />
             <h2 className="text-2xl font-bold text-primary">GreenNest</h2>
-            {user && <p>{user.email}</p>}
           </div>
         </div>
         <div className="navbar-center hidden lg:flex">
@@ -71,13 +70,68 @@ const Navbar = () => {
         </div>
         <div className="navbar-end">
           {user ? (
-            <a onClick={handleLogOut} className="btn">
-              Logout
-            </a>
+            <div className="flex items-center gap-2">
+              <img
+                className="h-10 w-10 rounded-[50%]"
+                src={user.photoURL}
+                alt=""
+              />
+              <button
+                className="btn"
+                popoverTarget="popover-1"
+                style={
+                  { anchorName: "--anchor-1" } /* as React.CSSProperties */
+                }
+              >
+                click
+              </button>
+
+              <ul
+                className="dropdown menu w-52 rounded-box bg-base-100 shadow-sm"
+                popover="auto"
+                id="popover-1"
+                style={
+                  { positionAnchor: "--anchor-1" } /* as React.CSSProperties */
+                }
+              >
+                <li>
+                  <a>DisplayName</a>
+                </li>
+                <li>
+                  <a onClick={handleLogOut}>Log Out</a>
+                </li>
+              </ul>
+            </div>
           ) : (
-            <Link to={"/auth/login"} className="btn">
-              Login
-            </Link>
+            <div>
+              {/* change popover-1 and --anchor-1 names. Use unique names for each dropdown */}
+              {/* For TSX uncomment the commented types below */}
+              <button
+                className="btn"
+                popoverTarget="popover-1"
+                style={
+                  { anchorName: "--anchor-1" } /* as React.CSSProperties */
+                }
+              >
+                click
+              </button>
+
+              <ul
+                className="dropdown menu w-52 rounded-box bg-base-100 shadow-sm"
+                popover="auto"
+                id="popover-1"
+                style={
+                  { positionAnchor: "--anchor-1" } /* as React.CSSProperties */
+                }
+              >
+                <li>
+                  <Link to={"/auth/login"}>Login</Link>
+                </li>
+                <li>
+                  <Link to={"/auth/signup"}>Sign Up</Link>
+                </li>
+              </ul>
+            </div>
           )}
         </div>
       </div>
