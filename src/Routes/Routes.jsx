@@ -10,6 +10,8 @@ import SignUp from "../Pages/SignUp/SignUp";
 import AllPlants from "../components/AllPlants/AllPlants";
 import ForgetPassword from "../Pages/FogetPassword/ForgetPassword";
 import PrivateRoutes from "../PrivateRoute/PrivateRoutes";
+import Loading from "../Pages/Loading/Loading";
+import Error from "../Pages/Error/Error";
 
 export const router = createBrowserRouter([
   {
@@ -20,11 +22,13 @@ export const router = createBrowserRouter([
         index: true,
         element: <Home></Home>,
         loader: () => fetch("/plant.json"),
+        hydrateFallbackElement: <Loading></Loading>
       },
       {
         path: "/allplants",
         element: <AllPlants></AllPlants>,
         loader: () => fetch("/plant.json"),
+        hydrateFallbackElement: <Loading></Loading>
       },
       {
         path: "/plants",
@@ -46,11 +50,13 @@ export const router = createBrowserRouter([
           </PrivateRoutes>
         ),
         loader: () => fetch("/plant.json"),
+        hydrateFallbackElement: <Loading></Loading>
       },
       {
         path: "/alldata",
         element: <AllPlants></AllPlants>,
         loader: () => fetch("/plant.json"),
+        hydrateFallbackElement: <Loading></Loading>
       },
       {
         path: "/resetpassword",
@@ -71,5 +77,9 @@ export const router = createBrowserRouter([
         element: <SignUp></SignUp>,
       },
     ],
+  },
+  {
+    path: "/*",
+    element: <Error></Error>
   },
 ]);

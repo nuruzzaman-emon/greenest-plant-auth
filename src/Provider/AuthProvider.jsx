@@ -18,35 +18,41 @@ const googleProvider = new GoogleAuthProvider();
 const auth = getAuth(app);
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
-  console.log(user);
+  const [loader, setLoader] = useState(true);
+  console.log(loader);
 
   const login = (email, password) => {
+    setLoader(true);
     return signInWithEmailAndPassword(auth, email, password);
   };
   const signUp = (email, password) => {
+    setLoader(true);
     return createUserWithEmailAndPassword(auth, email, password);
   };
 
   const profileUpdate = (profile) => {
+    setLoader(true);
     return updateProfile(auth.currentUser, profile);
   };
 
-  const resetPassword = (email) => { 
-    return sendPasswordResetEmail(auth,email)
-  }
+  const resetPassword = (email) => {
+    setLoader(true);
+    return sendPasswordResetEmail(auth, email);
+  };
 
   const logOut = () => {
+    setLoader(true);
     return signOut(auth);
   };
 
-  const signInWithGoogle = () => { 
-     return signInWithPopup(auth,googleProvider);
-  }
-
+  const signInWithGoogle = () => {
+    return signInWithPopup(auth, googleProvider);
+  };
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
+      setLoader(false);
     });
     return () => {
       unsubscribe();
@@ -56,6 +62,7 @@ const AuthProvider = ({ children }) => {
   const authInfo = {
     user,
     setUser,
+    loader,
     login,
     signUp,
     profileUpdate,

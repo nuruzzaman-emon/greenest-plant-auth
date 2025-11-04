@@ -17,8 +17,8 @@ const Profile = () => {
   };
 
   return (
-    <div className="w-11/12 mx-auto min-h-screen flex flex-col justify-center items-center bg-white">
-      <div className=" space-y-4 p-5">
+    <div className="w-11/12 mx-auto min-h-screen flex flex-col justify-center items-center bg-white ">
+      <div className=" space-y-4 p-5 ">
         <div>
           <h2 className="text-2xl font-semibold mb-4">
             Name : {user.displayName}
@@ -29,7 +29,7 @@ const Profile = () => {
           <img className="w-96 h-96 rounded-[50%]" src={user.photoURL} alt="" />
         </div>
       </div>
-      <div className="card bg-base-100 w-full max-w-lg shrink-0 shadow-2xl p-5">
+      <div className="card bg-base-100 w-full max-w-lg shrink-0 shadow-2xl p-5 mb-5">
         <h1 className="text-3xl font-bold my-5">Update Your Profile</h1>
         <div className="card-body w-full">
           <form onSubmit={handleUpdateForm}>
